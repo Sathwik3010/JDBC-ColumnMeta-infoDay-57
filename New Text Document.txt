@@ -1,0 +1,14 @@
+ResultSet MetaData
+-------------------
+it is an interface present in java.sql package.
+Driver Software vendor is Responsible to provide implementation.
+it provides information about database table represented by resultSet Object
+useful to get number of columns, column types ... etc.
+we can get ResultSetMetaData Object by using getMetaData() method of ResultSet interface.
+
+public ResultSetMetaData getMetaData();
+
+ex: ResultSetMetaData rsmd = rs.getMetaData();
+
+once we got the ResultSetMetaData Object we can call the following methods on that Object like
+getColumnCount(), getColumnName(), getColumnType()..etc
